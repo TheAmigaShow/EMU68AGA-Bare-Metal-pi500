@@ -1,0 +1,6 @@
+[all]
+arm_64bit=1
+kernel_address=0x80000
+kernel=emu68aga-pi500-test.img
+framebuffer_depth=32
+framebuffer_ignore_alpha=1

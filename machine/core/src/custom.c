@@ -20,7 +20,14 @@
 /* --------------------------------------------------------------------------
  * logging
  * ------------------------------------------------------------------------ */
-#ifdef AGA_PISTORM
+#if defined(PI500PLUS_BRINGUP)
+/* Early display-only kernel has no formatted log device yet. */
+void aga_logf(aga_t *a, const char *fmt, ...)
+{
+    (void)a;
+    (void)fmt;
+}
+#elif defined(AGA_PISTORM)
 extern void vkprintf(const char *format, va_list args);
 void aga_logf(aga_t *a, const char *fmt, ...)
 {

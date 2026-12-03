@@ -1,5 +1,7 @@
 # EMU68AGA Bare Metal — Raspberry Pi 4
 
+**Pi 500+ development branch:** [Download and test the first AGA framebuffer kernel](pi500plus/README.md).
+
 **Future Retro Fusion | Independent Raspberry Pi 4 development project**
 
 A standalone bare-metal Amiga/AGA emulation system for Raspberry Pi 4B, integrating Emu68 and AGA-PiStorm chipset emulation with a Pi4-specific VL805/xHCI USB host. No physical Amiga motherboard or PiStorm adapter is required.
